@@ -1,0 +1,2 @@
+# Keep bytes identical on every OS so SHA-256 hashes in MANIFEST match.
+* -text
